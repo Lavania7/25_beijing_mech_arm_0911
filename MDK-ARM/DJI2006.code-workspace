@@ -1,0 +1,14 @@
+{
+    "folders": [
+        {
+            "path": "."
+        }
+    ],
+    "settings": {
+        "files.associations": {
+            "m3508.h": "c",
+            "sucker.h": "c"
+        }
+    },
+    "extensions": {}
+}

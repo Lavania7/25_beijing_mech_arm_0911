@@ -1,0 +1,14 @@
+{
+    "files.associations": {
+        "joint.h": "c",
+        "dm4340.h": "c",
+        "dm_motor.h": "c",
+        "dbus.h": "c",
+        "omni_wheel_cal.h": "c",
+        "gravity_cal.h": "c",
+        "rm_motor.h": "c",
+        "m3508.h": "c",
+        "bmi088.h": "c",
+        "dma.h": "c"
+    }
+}
